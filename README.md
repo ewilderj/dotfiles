@@ -9,6 +9,7 @@ Personal shell and terminal configuration.
 - **bash/bashrc** — main bash config (git prompt, editor, aliases)
 - **bash/ghostty-colors.bash** — auto-tints Ghostty tabs (bash version)
 - **ghostty/config** — Ghostty terminal config (Dracula theme, FiraCode Nerd Font)
+- **uv/uv.toml** — hardened supply-chain defaults for `uv` (`exclude-newer`, `no-build`, `first-index`, `system-certs`, `malware-check`)
 
 ## Install
 

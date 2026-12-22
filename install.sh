@@ -24,6 +24,7 @@ link "$DOTFILES/zsh/ghostty-colors.zsh" "$HOME/.config/ghostty-colors.zsh"
 link "$DOTFILES/bash/bashrc"            "$HOME/.bashrc"
 link "$DOTFILES/bash/ghostty-colors.bash" "$HOME/.config/ghostty-colors.bash"
 link "$DOTFILES/ghostty/config"         "$HOME/.config/ghostty/config"
+link "$DOTFILES/uv/uv.toml"             "$HOME/.config/uv/uv.toml"
 
 # SSH config (macOS only — uses 1Password agent)
 if [[ "$(uname)" == "Darwin" ]]; then
