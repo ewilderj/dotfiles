@@ -1,7 +1,7 @@
 # Hardened supply-chain defaults for uv (managed via ~/git/dotfiles/uv/uv.toml)
 # Override selectively only when vetted:
 #   Urgent security fix inside cooldown: uv lock --exclude-newer-package <pkg>=false
-#   Vetted sdist-only dependency:        UV_NO_BUILD=0 uv ...
+#   Vetted git/sdist-only dependency:    --no-binary-package <pkg> (or [tool.uv] no-binary-package = ["<pkg>"])
 
 required-version = ">=0.12.0"
 
